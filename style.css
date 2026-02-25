@@ -1,0 +1,100 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(7, 7, 54);
+    color: #000000;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: rgba(252, 5, 63, 0.842);
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+h2{
+    color:rgba(252, 5, 63, 0.842);
+    border: #000000;
+    -webkit-text-stroke: 1px #000000;
+}
+
+p {
+    line-height: 1.6;
+    text-align: center;
+}
+
+ul, ol {
+    padding-left: 20px;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+nav {
+    margin-top: 10px;
+    text-align: center;
+    margin: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    margin-right: 15px;
+    color: #333;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.2s ease
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: rgb(97, 145, 233);
+}
+
+img {
+    margin: auto;
+    padding: 30px;
+    max-height: 300px;
+    justify-content: center;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+section.sobremim, .rotina {
+    color: #a06262;
+    background-color: rgb(106, 186, 236);
+    padding: 5px;
+    border-radius: 15px;
+    
+}
+
+section.interesses {
+    color: rgb(106, 186, 236);
+    background-color: #a06262;
+    padding: 5px;
+    border-radius: 15px;
+}
+
+footer {
+    color: rgba(252, 5, 63, 0.842) ;
+
+}
